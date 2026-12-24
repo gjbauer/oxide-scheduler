@@ -1,0 +1,7 @@
+[package]
+name = "oxide-scheduler"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+axsched = "0.3.1"
